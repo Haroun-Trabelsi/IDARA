@@ -1,8 +1,5 @@
-# To get started with Dependabot version updates, you'll need to specify which
-# package ecosystems to update and where the package manifests are located.
-# Please see the documentation for all configuration options:
-# https://docs.github.com/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
-
+# Dependabot disabled 2026-11-14 at Haroun's request (weekly npm PRs = clutter).
+# Dependency updates are handled by a GLM agent doing a consolidated monthly sweep instead.
 version: 2
 updates:
   - package-ecosystem: "npm"
@@ -10,4 +7,5 @@ updates:
       - "/client"
       - "/server"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
+    open-pull-requests-limit: 0
